@@ -1,0 +1,49 @@
+{
+  "header": {
+    "home": "Ana sayfa",
+    "products": "Ürünler",
+    "add-products": "Yeni ürün ekle",
+    "profile": "Profil",
+    "setting": "Ayarlar",
+    "logout": "Çıkış yap"
+  },
+  "home": {
+    "welcomeFonderDashboard": "Fonder yönetim paneline hoş geldiniz"
+  },
+  "products": {
+    "allProductsList": "Tüm ürün listesi",
+    "productImage": "Ürün görseli",
+    "productName": "Ürün adı",
+    "productDetails": "Ürün detayları",
+    "productPrice": "Ürün fiyatı",
+    "editProduct": "Ürünü düzenle"
+  },
+  "add-product": {
+    "addProductdata": "Ürün bilgisi ekle",
+    "productName": "Ürün adı",
+    "productDetails": "Ürün detayları",
+    "productPrice": "Ürün fiyatı",
+    "addNewProduct": "Yeni Ürün ekle"
+  },
+  "profile": {
+    "profile": "Profil",
+    "name": "İsim",
+    "surname": "Soyisim",
+    "age": "Yaş",
+    "email": "Email",
+    "phone": "Telefon",
+    "address": "Adres"
+  },
+  "setting": {
+    "profileSetting": "Profil ayarları",
+    "name": "İsim",
+    "age": "Yaş",
+    "amail": "Email",
+    "ahone": "Telefon",
+    "address": "Adres",
+    "admin": "Admin",
+    "user": "Kullanıcı",
+    "isActive": "Aktif mi?",
+    "updateProfile": "Profili güncelle"
+  }
+}

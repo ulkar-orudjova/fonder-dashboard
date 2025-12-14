@@ -1,0 +1,63 @@
+@use "../variables" as *;
+.loginSection {
+  padding-top: 100px;
+  height: calc(100vh - 70px);
+  .container {
+    .row {
+      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+      height: 65vh;
+      .loginSectionTitle {
+        color: $darkGray;
+        margin: 20px 0;
+      }
+      .loginBox {
+        //background-color: $black;
+        background-color: $pureWhite;
+        width: 30%;
+        padding: 30px;
+        border-radius: 10px;
+        form {
+          display: flex;
+          flex-direction: column;
+          color: $gray;
+          .userBox {
+            margin-bottom: 20px;
+            .errorMsg {
+              color: $red;
+              font-size: 16px;
+            }
+          }
+          input {
+            width: 100%;
+            padding: 10px 0;
+            font-size: 16px;
+            color: $gray;
+            margin-bottom: 10px;
+            border: none;
+            border-bottom: 1px solid $gray;
+            outline: none;
+            background: transparent;
+          }
+          .loginBtn {
+            padding: 10px;
+            background-color: $blue;
+            color: $white;
+            border: none;
+            border-radius: 9999px;
+            font-size: 20px;
+            font-weight: 700;
+            cursor: pointer;
+            &:hover {
+               background-color: $black;
+            }
+            &:active {
+              transform: scale(0.8);
+            }
+          }
+        }
+      }
+    }
+  }
+}

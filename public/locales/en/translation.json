@@ -1,0 +1,49 @@
+{
+  "header": {
+    "home": "Home",
+    "products": "All Products",
+    "add-products": "Add new product",
+    "profile": "Profile",
+    "setting": "Setting",
+    "logout": "Log out"
+  },
+  "home": {
+    "welcomeFonderDashboard": "Welcome Fonder Dashboard"
+  },
+  "products": {
+    "allProductsList": "All Products List",
+    "productImage": "Product Image",
+    "productName": "Product Name",
+    "productDetails": "Product Details",
+    "productPrice": "Product Price",
+    "editProduct": "Edit Product"
+  },
+  "add-product": {
+    "addProductdata": "Add product data",
+    "productName": "Product Name",
+    "productDetails": "Product Details",
+    "productPrice": "Product Price",
+    "addNewProduct": "Add new product"
+  },
+  "profile": {
+    "profile": "Profile",
+    "name": "Name",
+    "surname":"Surname",
+    "age": "Age",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address"
+  },
+  "setting": {
+    "profileSetting": "Profile Setting",
+    "name": "Name",
+    "age": "Age",
+    "amail": "Email",
+    "ahone": "Phone",
+    "address": "Address",
+    "admin": "Admin",
+    "user": "User",
+    "isActive": "Is active ?",
+    "updateProfile": "UPDATE PROFILE"
+  }
+}

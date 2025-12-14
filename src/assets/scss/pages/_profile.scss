@@ -1,0 +1,147 @@
+@use "../variables" as *;
+
+/* profile.scss - Açıq Rənglərə Uyğunlaşdırılmış Dizayn */
+
+// Rəng Dəyişənləri (Variables)
+$black: #100f14;
+$pureWhite: #ffffff;
+$white: #fcfcf7; // Əsas kart fonu
+$lightGray: #fcfcf899;
+$orange: #f23400;
+$darkGray: #3f3e41; // Tünd mətn rəngi
+$pink: #ffd6ec;
+$blue: #3538e7;
+$success: #008031;
+$yellow: #f3fdbf;
+$bgColorDashed: hsla(60, 45%, 98%, 0.2);
+$grey: #100f1466; // Yarı-şəffaf qara (Divider)
+$gray: #100f1433; // Daha şəffaf qara (Kölgə)
+$lightColor: #ecede4;
+$overlayColor: #100f1480;
+
+.profile {
+  // Body fonu kənardan gəldiyi üçün buraya background-color vermirik.
+  color: $darkGray; // Əsas mətn rəngi tünd boz
+  height: 100vh;
+  padding: 60px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  .container {
+    .row {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      .profileTitle {
+        font-size: 27px;
+        color: $darkGray; // Başlığı narıncı ilə vurğulayırıq
+        margin-bottom: 35px;
+        text-align: center;
+        
+      }
+
+      .profileUserData {
+        width: 600px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: $white; // Əsas kart fonu: $white
+        border-radius: 12px;
+        padding: 30px 40px;
+        box-shadow: 0 4px 20px $gray; // Açıq kölgə
+        border: 1px solid $lightColor; // Çox yüngül kənar xətt
+
+        @media (min-width: 992px) {
+          flex-direction: row;
+          align-items: flex-start;
+          gap: 40px;
+        }
+      }
+
+      .profileImg {
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 2px solid $darkGray; // Narıncı çərçivə
+        box-shadow: 0 0 10px $gray;
+        margin-bottom: 30px;
+        flex-shrink: 0;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          display: block;
+        }
+      }
+
+      .rightSide {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        color: $gray; // Məlumat mətninin rəngi
+
+        h2,
+        p,
+        a {
+          margin: 8px 0;
+          padding-bottom: 5px;
+          font-size: 1.15rem;
+          color: $darkGray!important;
+          // Divider üçün daha yüngül rəng istifadə edirik
+          border-bottom: 1px dashed $lightColor;
+        }
+
+        // Sonda olan link və ya paraqrafdan xətti götürək
+        :last-child {
+          border-bottom: none;
+        }
+
+        h2 {
+          font-size: 22px;
+          font-weight: 600;
+          color: $darkGray; // Ad/Soyad üçün daha tünd
+
+          &.surname {
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+          }
+        }
+
+        p.age {
+          font-style: italic;
+          color: $darkGray;
+        }
+
+        a {
+          color: $blue; // Linklər üçün mavi rəng (daha professional görünüş)
+          text-decoration: none;
+          transition: color 0.3s ease;
+
+          // HTML-dən gələn mətnləri tətbiq etmədən əvvəl məlumatın başlığını vurğulayaq
+          span {
+            color: $orange;
+            font-weight: 600;
+          }
+
+          &:hover {
+            color: $orange; // Hover zamanı narıncıya keçid
+            text-decoration: underline;
+          }
+
+          &.address {
+            display: block;
+            margin-top: 15px;
+            padding-top: 10px;
+            color: $darkGray;
+            font-size: 1.1rem;
+
+            // Address mətnini sadə saxlayırıq.
+          }
+        }
+      }
+    }
+  }
+}

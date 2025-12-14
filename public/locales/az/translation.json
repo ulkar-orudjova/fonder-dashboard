@@ -1,0 +1,49 @@
+{
+  "header": {
+    "home": "Ana səhifə",
+    "products": "Məhsullar",
+    "add-products": "Yeni məhsul əlavə et",
+    "profile": "Profil",
+    "setting": "Ayarlar",
+    "logout": "Çıxış"
+  },
+  "home": {
+    "welcomeFonderDashboard": "Fonder idarə panelinə xoş gəlmisiniz"
+  },
+  "products": {
+    "allProductsList": "Bütün məhsulların siyahısı",
+    "productImage": "Məhsul şəkli",
+    "productName": "Məhsul adı",
+    "productDetails": "Məhsul detalları",
+    "productPrice": "Məhsul qiyməti",
+    "editProduct": "Məhsulunu redaktə et"
+  },
+  "add-product": {
+    "addProductdata": "Məhsul məlumatı əlavə et",
+    "productName": "Məhsul adı",
+    "productDetails": "Məhsul detalları",
+    "productPrice": "Məhsul qiyməti",
+    "addNewProduct": "Yeni məhsul əlavə et"
+  },
+  "profile": {
+    "profile": "Profil",
+    "name": "Ad",
+    "surname": "Soyad",
+    "age": "Yaş",
+    "email": "Email",
+    "phone": "Telefon",
+    "address": "Ünvan"
+  },
+  "setting": {
+    "profileSetting": "Profil ayarları",
+    "name": "Ad",
+    "age": "Yaş",
+    "amail": "Email",
+    "ahone": "Telefon",
+    "address": "Ünvan",
+    "admin": "Admin",
+    "user": "İstifadəçi",
+    "isActive": "Aktivdir?",
+    "updateProfile": "Profili yenilə"
+  }
+}

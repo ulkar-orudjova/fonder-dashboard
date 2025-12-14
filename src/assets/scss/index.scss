@@ -1,0 +1,13 @@
+@import "./base";
+
+//components
+@import"./components/header";
+@import"./components/loading";
+
+
+//pages
+@import"./pages/home";
+@import"./pages/Dashboard/all-products";
+@import"./pages/Dashboard/edit-product";
+@import"./pages/login";
+@import"./pages/profile";

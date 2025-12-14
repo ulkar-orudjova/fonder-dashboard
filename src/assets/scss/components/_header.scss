@@ -1,0 +1,256 @@
+@use "../variables" as *;
+
+$sidebar-width: 290px;
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: $sidebar-width;
+  background-color: $pureWhite;
+  border-right: 1px solid $gray;
+  color: $black;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+
+  .container {
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  .row {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 0;
+  }
+  .logo {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid $gray;
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+
+      // SVG Logo rəngi (qara və ya göy ola bilər)
+      svg {
+        width: 120px;
+        height: auto;
+        // Logonu tünd rəng edirik ki, ağ fonda görünsün
+        fill: $black;
+      }
+    }
+  }
+
+  // --- NAVBAR ---
+  .navBar {
+    flex-grow: 1;
+    padding: 20px 0;
+    overflow-y: auto;
+
+    .navList {
+      list-style: none;
+      padding: 0 15px; // Kənarlardan boşluq
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+
+      ul {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+
+        .listItem {
+          width: 100%;
+            padding-bottom: 4px;
+          a {
+            display: flex;
+            align-items: center;
+            padding: 12px 15px;
+            color: $darkGray; // Yazı rəngi tünd boz
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+
+            // Aktiv link (seçilmiş səhifə)
+            &.active {
+              //background-color: #1877f1; // Aktiv olanda göy fon
+              background-color: $black; // Aktiv olanda göy fon
+              color: $pureWhite; // Yazı ağ olur
+              font-weight: 600;
+              box-shadow: 0 4px 10px rgba($black, 0.3);
+            }
+
+            // Hover (üzərinə gələndə)
+            &:hover:not(.active) {
+              background-color: $lightColor; // Açıq boz fon
+              color: $black;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // --- DİL DƏYİŞMƏ (Yeni Hissə) ---
+  .inps {
+    padding: 15px 20px;
+    margin-top: 30px;
+    border-top: 1px solid $gray; // Yuxarıdan xətt
+    .language {
+      width: 100%;
+      padding: 10px 15px;
+      appearance: none; // Standart oxu gizlədir (daha modern görünüş üçün)
+      //background-color: $lightColor; // #ecede4
+      border: 1px solid transparent;
+      border-radius: 9999px;
+      color: $darkGray;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+      transition: all 0.3s ease;
+
+      // Select ox işarəsini (SVG) əlavə etmək üçün
+      background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233f3e41' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+      background-repeat: no-repeat;
+      background-position: right 10px center;
+      background-size: 16px;
+
+      &:hover {
+        background-color: $lightColor;
+      }
+
+      &:focus {
+        border-color: $blue; // Fokus olanda göy çərçivə
+        background-color: $pureWhite;
+      }
+
+      option {
+        color: $black;
+        background-color: $pureWhite;
+        padding: 10px;
+      }
+    }
+  }
+
+  // --- LOGIN / USER ---
+  .avatar,
+  .userArea {
+    padding: 20px;
+    border-top: 1px solid $gray;
+    background-color: $white; // Çox açıq krem rəngi (variables-dan)
+    position: relative;
+  }
+
+  // Giriş olunmayıb
+  .userArea {
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: $black; // Düymə qara
+      color: $pureWhite;
+      padding: 12px;
+      border-radius: 9999px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+
+      .login {
+        margin-right: 8px;
+        font-size: 1.2rem;
+      }
+
+      &:hover {
+        background-color: $blue; // Hoverda göy olsun
+      }
+    }
+  }
+
+  // Giriş olunub
+  .avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .loginIcon {
+      font-size: 2.2rem;
+      color: $darkGray;
+      cursor: pointer;
+      transition: color 0.3s;
+
+      &:hover {
+        color: $blue;
+      }
+    }
+
+    // Dropdown Menu
+    .userMenu {
+      position: absolute;
+      bottom: 85px; // Avatarın üzərində
+      left: 15px;
+      right: 15px;
+      background-color: $pureWhite;
+      border: 1px solid $gray;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1); // Yumşaq kölgə
+      padding: 8px 0;
+      list-style: none;
+
+      visibility: hidden;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.3s ease;
+
+      &.active {
+        visibility: visible;
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .userMenuItem {
+        a,
+        .logoutBtn {
+          display: flex;
+          align-items: center;
+          width: 100%;
+          padding: 10px 20px;
+          text-decoration: none;
+          color: $black;
+          font-size: 14px;
+          background: none;
+          border: none;
+          cursor: pointer;
+          transition: background 0.2s;
+
+          &:hover {
+            background-color: $lightColor;
+          }
+        }
+
+        .logoutBtn {
+          color: $orange; // Çıxış düyməsi narıncı (user variable)
+          justify-content: space-between;
+
+          &:hover {
+            background-color: rgba($orange, 0.1);
+          }
+        }
+      }
+    }
+  }
+}
